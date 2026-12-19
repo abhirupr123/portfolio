@@ -2,540 +2,339 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Abhirup Roy Portfolio</title>
-    <link rel="icon" type="image/x-icon" href="https://static.vecteezy.com/system/resources/previews/000/606/220/original/letter-a-logo-design-concept-template-vector.jpg">
-
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/unicons.css">
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-
-    <!-- MAIN STYLE -->
-    <link rel="stylesheet" href="css/tooplate-style.css">
-    
-<!--
-
-Tooplate 2115 Marvel
-
-https://www.tooplate.com/view/2115-marvel
-
--->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Abhirup Roy — Software Engineer at Paytm. Production payment systems, Python/FastAPI backends, and AI tooling.">
+    <meta name="author" content="Abhirup Roy">
+    <meta name="theme-color" content="#f4f1ea">
+    <title>Abhirup Roy — Software Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c6b5c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='ui-sans-serif,system-ui,sans-serif' font-size='16' font-weight='700' fill='%23f4f1ea'%3EAR%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
-    <!-- Loading Screen -->
-    <div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--bg-primary); display: flex; align-items: center; justify-content: center; z-index: 9999; transition: opacity 0.5s ease;">
-      <div class="loading-spinner" style="width: 50px; height: 50px; border: 3px solid var(--border-color); border-top: 3px solid var(--primary-color); border-radius: 50%; animation: spin 1s linear infinite;"></div>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- MENU -->
-    <nav class="navbar navbar-expand-sm navbar-light">
-        <div class="container">
-            <a class="navbar-brand" href="index.html"><i class='uil uil-user'></i> Abhirup</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">AR</span>
+          <span class="brand-name">Abhirup Roy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Stack</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
 
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-                <span class="navbar-toggler-icon"></span>
-                <span class="navbar-toggler-icon"></span>
-            </button>
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <p class="eyebrow">Noida, India · Software Engineer</p>
+        <h1>Abhirup Roy</h1>
+        <p class="hero-role">Software Engineer at Paytm — Production Payment Systems, Python/FastAPI Backends &amp; AI Tooling</p>
+        <p class="hero-copy">Focused on correctness under failure: concurrent state, retries, and partial payment failures. Builds multi-agent developer tooling and LLM-powered applications in Python (FastAPI, Gemini, AWS Bedrock).</p>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link"><span data-hover="About">About</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#project" class="nav-link"><span data-hover="Projects">Projects</span></a>
-                    </li>
-                    <li class="nav-item">
-                      <a href="#certificate" class="nav-link"><span data-hover="Certificates">Certificates</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link"><span data-hover="Resume">Resume</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#contact" class="nav-link"><span data-hover="Contact">Contact</span></a>
-                    </li>
-                </ul>
-
-                <!--<ul class="navbar-nav ml-lg-auto">
-                    <div class="ml-lg-4">
-                      <div class="color-mode d-lg-flex justify-content-center align-items-center">
-                        <i class="color-mode-icon"></i>
-                        Change Theme
-                      </div>
-                    </div>
-                </ul>-->
-            </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a class="btn" href="https://github.com/abhirupr123">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+          <a class="btn" href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+          <a class="btn" href="mailto:chandraniroy.sk@gmail.com">Email</a>
         </div>
-    </nav>
 
-    <!-- ABOUT -->
-    <section class="about full-screen d-lg-flex justify-content-center align-items-center" id="about">
-      <div class="particles-bg" id="particles-js"></div>
-        <div class="container">
-            <div class="row">
-                
-                <div class="col-lg-7 col-md-12 col-12 d-flex align-items-center">
-                    <div class="about-text">
-                        <small class="small-text">
-                          <span class="desktop-block">Engineering ideas into products that scale. </span>
-                          <span class="mobile-block">Crafted by Abhirup Roy!</span>
-                        </small>
-                        <h1 class="animated animated-text">
-                            <span class="mr-2">Hey folks, I'm</span>
-                                <div class="animated-info">
-                                    <span class="animated-item">Abhirup Roy</span>
-                                    <span class="animated-item">Android Developer</span>
-                                    <span class="animated-item">Full Stack Developer</span>
-                                    <span class="animated-item">DSA & CP Enthusiast</span>
-                                </div>
-                        </h1>
+        <ul class="proof-strip">
+          <li>2.5+ yrs production payments</li>
+          <li>LeetCode Knight (2000+, Top 2%)</li>
+          <li>3x 2025 Hackathon Finalist</li>
+        </ul>
+      </section>
 
-                        <p style="padding-top: 53pt;">
-                          Building a successful product is challenging. As a Full Stack and Android Developer, I specialize in building scalable and user-centric applications, with strong problem-solving abilities, a solid foundation in Data Structures & Algorithms, experience in Competitive Programming and a deep understanding of Android Architecture.
-                        </p>
-                        
-                        <div class="tech-stats">
-                          <div class="stat-item">
-                            <div class="stat-number">2+</div>
-                            <div class="stat-label">Years Experience</div>
-                          </div>
-                          <div class="stat-item">
-                            <div class="stat-number">15+</div>
-                            <div class="stat-label">Projects Completed</div>
-                          </div>
-                          <div class="stat-item">
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Technologies</div>
-                          </div>
-                          <div class="stat-item">
-                            <div class="stat-number">1900+</div>
-                            <div class="stat-label">Leetcode Rating (Knight)</div>
-                          </div>
-                        </div>
-                        
-                        <div class="custom-btn-group mt-4">
-                          <a href="https://drive.google.com/uc?export=download&id=1QA2udPgv7OcLXOGijCzObrFJ0G38WBJS" class="btn mr-lg-2 custom-btn"><i class='uil uil-file-alt'></i> Download Resume</a>
-                          <a href="#contact" class="btn custom-btn custom-btn-bg custom-btn-link">Hire Me</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-5 col-md-12 col-12">
-                    <div class="about-image svg">
-                        <img src="images/undraw/WhatsApp Image 2023-12-21 at 01.50.34.jpeg" class="img-fluid" style="width: 400px; height: 375px; border-radius: 50%; margin-left: 15%;">
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="project py-4" id="project">
-      <div class="container">
-        <div class="project-intro col-lg-10 text-center mx-auto">
-          <small class="small-text">Product Snapshots</small>
-          <h2>My Projects</h2>
-          <p>Snapshots from engagements where I built production-ready solutions. Click any project tile to open a deep dive with links and full context.</p>
+      <section class="section wrap" id="projects">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Flagship projects</h2>
+          <p>Backends and tools built around citations, verification, agent evaluation, and payment-integration failure modes.</p>
         </div>
 
         <div class="project-grid">
-          <article class="project-card">
-            <a class="project-thumb" href="project-digital-learners-passbook.html">
-              <img src="images/project/Screenshot (93).png" alt="Digital Learners' Passbook dashboard screenshot">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View More</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>GovTech</span>
-                <span>MERN · DigiLocker</span>
-              </div>
-              <h3>Digital Learners' Passbook</h3>
-              <p>A DPI-ready credential wallet for DIKSHA that surfaces every verified achievement per learner.</p>
+          <article class="card">
+            <p class="card-kicker">Backend · Cited analysis</p>
+            <h3>IPOLens — Cited IPO Analysis Backend</h3>
+            <p>Built so analysts can trace every IPO figure to its prospectus page. Handles 500+ page RHPs with a <code>SKIP LOCKED</code> queue, transactional outbox, SHA-256 store, cited <code>Decimal</code> financials, and audit log.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+            </ul>
+            <p class="metric">139 tests</p>
+            <div class="card-links">
+              <a href="https://github.com/abhirupr123/ipolens">GitHub</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <a class="project-thumb" href="project-flux-fashion.html">
-              <img src="images/project/Screenshot (12).png" alt="Flux Fashion storefront">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View More</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>E-Commerce</span>
-                <span>React · Firebase</span>
-              </div>
-              <h3>Flux Fashion</h3>
-              <p>An apparel marketplace with Firestore inventory, Redux carts, and Razorpay-backed checkout.</p>
+          <article class="card">
+            <p class="card-kicker">AI · Verification</p>
+            <h3>FactScope — AI Verification Platform</h3>
+            <p>Chrome extension + FastAPI backend using Gemini to extract checkable claims from pages and images, with SQLite FTS5 ranking evidence for cited findings.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>SQLite</li>
+              <li>Gemini</li>
+            </ul>
+            <p class="metric">109 tests</p>
+            <div class="card-links">
+              <a href="https://github.com/abhirupr123/factscope">GitHub</a>
+              <a href="https://factscope.netlify.app/">Live Demo</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <a class="project-thumb" href="project-stockx.html">
-              <img src="images/project/Screenshot (30).png" alt="StockX crypto dashboard">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View More</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>FinTech</span>
-                <span>React · Chart.js</span>
-              </div>
-              <h3>StockX</h3>
-              <p>A live markets dashboard covering crypto prices, exchanges, and contextual news feeds.</p>
+          <article class="card">
+            <p class="card-kicker">AI · Agent evaluation</p>
+            <h3>Indic Support Triage — LLM Agent Benchmark</h3>
+            <p>OpenEnv environment served by FastAPI to train and evaluate LLM support agents on email triage and replies. v2 adds rubric grading, unsafe-reply penalties, a 60-email Hinglish/Hindi/English fintech task, and 12 held-out emails.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>OpenEnv</li>
+              <li>Pytest</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <p class="metric">33 tests</p>
+            <div class="card-links">
+              <a href="https://github.com/abhirupr123/email-triage-env">GitHub</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <a class="project-thumb" href="project-covac.html">
-              <img src="images/project/Home Page 1.png" alt="Co-Vac vaccine order dashboard">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View More</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Healthcare</span>
-                <span>Node · MySQL</span>
-              </div>
-              <h3>Co-Vac</h3>
-              <p>End-to-end Covid vaccine management for patients, hospitals, and supply monitoring.</p>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" href="project-skillsnap.html">
-              <img src="images/project/WhatsApp Image 2025-12-21 at 22.11.49 (3).jpeg" alt="SkillSnap App Interface">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View More</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Android</span>
-                <span>AI Coach</span>
-              </div>
-              <h3>SkillSnap</h3>
-              <p>Personal micro-coach creating 7-day AI-generated learning plans with daily reminders.</p>
+          <article class="card">
+            <p class="card-kicker">Payments · Integration contracts</p>
+            <h3>Shipcert — Payment Integration Verifier</h3>
+            <p>Turns Razorpay (6 rules) and Stripe (5 rules) go-live checklists into executable contracts run against an Express fault-injecting simulator for duplicate webhooks and bad signatures.</p>
+            <ul class="tags">
+              <li>Node.js</li>
+              <li>TypeScript</li>
+              <li>MCP</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <p class="metric">27 tests</p>
+            <div class="card-links">
+              <a href="https://github.com/abhirupr123/shipcert">GitHub</a>
             </div>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="project py-5" id="certificate">
-      <div class="container">
-        <div class="project-intro col-lg-10 text-center mx-auto">
-          <small class="small-text">Where Ideas Took Flight</small>
-          <h2>Hackathon Highlights</h2>
-          <p>Hackathons have been pivotal in shaping my engineering journey. Here are some highlights from my participation in various hackathons.</p>
+      <section class="section wrap" id="experience">
+        <div class="section-head">
+          <p class="eyebrow">Work</p>
+          <h2>Experience</h2>
         </div>
 
-        <div class="project-grid achievement-grid">
-          <article class="project-card achievement-card">
-            <a class="project-thumb" href="achievement-grabhack.html">
-              <img src="images/project/Screenshot (176).png" alt="GrabHack 2025 Placeholder">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View Details</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Finalist</span>
-                <span>AI Integration</span>
-              </div>
-              <h3>GrabHack 2025</h3>
-              <p>AI-powered assistant for dynamic payment integration, automating scripts and generating wrapper libraries.</p>
+        <ol class="timeline">
+          <li class="role">
+            <div class="role-meta">
+              <p class="role-dates">Dec 2025 – Present</p>
+              <p class="role-place">Noida</p>
             </div>
-          </article>
-
-          <article class="project-card achievement-card">
-            <a class="project-thumb" href="achievement-elasticftf.html">
-              <img src="images/project/Screenshot (178).png" alt="Elastic Forge 2025 Placeholder">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View Details</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Finalist</span>
-                <span>AI Security</span>
-              </div>
-              <h3>Elastic Forge the Future 2025</h3>
-              <p>Real-time browser-based misinformation and phishing detection powered by Elasticsearch and Explainable AI.</p>
-            </div>
-          </article>
-
-          <article class="project-card achievement-card">
-            <a class="project-thumb" href="achievement-gsma.html">
-              <img src="images/project/Screenshot (192).png" alt="GSMA Challenge Placeholder">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View Details</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Finalist</span>
-                <span>Telco Security</span>
-              </div>
-              <h3>GSMA-Nokia Open Gateway Hackathon 2025</h3>
-              <p>Telco-verified consent receipt system preventing fraud in digital onboarding via network-level identity checks.</p>
-            </div>
-          </article>
-
-          <article class="project-card achievement-card">
-            <a class="project-thumb" href="achievement-hackfest.html">
-              <img src="images/project/Screenshot (170).png" alt="HackFest Crack Detective">
-              <span class="project-thumb__cta"><i class="fas fa-external-link-alt"></i> View Details</span>
-            </a>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Finalist</span>
-                <span>Computer Vision</span>
-              </div>
-              <h3>Axiscades-Mistral HackFest 2023</h3>
-              <p>ML-powered inspection workflow that spots dents and measures surface anomalies from imagery.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    <!-- FEATURES -->
-    <section class="resume py-5 d-lg-flex justify-content-center align-items-center" id="resume">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-12">
-                  <h2 class="mb-4">Experience</h2>
-
-                    <div class="timeline">
-                      
-                        <div class="timeline-wrapper">
-                             <div class="timeline-yr">
-                                  <span>2026</span>
-                             </div>
-                             <div class="timeline-info">
-                                  <h3><span>Software Engineer</span><small>Paytm</small></h3>
-                                  <p>Drove revenue and improved payment UX by optimizing ad-rendering and network interception, recovering ₹50L monthly. Built a smart engine to prioritize UPI based on real-time success rates, and streamlined app updates to refresh workflows instantly without downloads.</p>
-                             </div>
-                        </div>
-                      
-                        <div class="timeline-wrapper">
-                             <div class="timeline-yr">
-                                  <span>2025</span>
-                             </div>
-                             <div class="timeline-info">
-                                  <h3><span>Software Engineer</span><small>SmartQ - Compass Group</small></h3>
-                                  <p>Scaled payment systems for global use, including meal plan integration across 85% of U.S. locations. Created a simulation environment to test flows without hardware, and redesigned architecture for modularity, boosting code reusability by 40%.</p>
-                             </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                             <div class="timeline-yr">
-                                  <span>2024</span>
-                             </div>
-                             <div class="timeline-info">
-                                  <h3><span>Software Engineer Intern</span><small>SmartQ - Compass Group</small></h3>
-                                  <p>During my internship, I modernized our menu systems to handle complex pricing for over 100,000 students and guests. I focused on enhancing security and data reliability, ensuring that user sessions remained secure and consistent during high-traffic periods.</p>
-                             </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                          <div class="timeline-yr">
-                               <span>2023</span>
-                          </div>
-                          <div class="timeline-info">
-                               <h3><span>Software Engineering Intern</span><small>Code4Gov Tech (Samagra Governance)</small></h3>
-                               <p>I was selected from a pool of 1,500 applicants to build Digital Public Goods (DPGs) for DIKSHA, a national-scale education platform. I developed a digital passbook for learners to securely manage their credentials and integrated national identity APIs, which improved the platform's data processing speed by 40%.</p>
-                          </div>
-                        </div>
-
-                        <!-- <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                                <span>2022</span>
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Trainee</span><small>Google Cloud Career Readiness Program</small></h3>
-                                <p>Created and deployed virtual machines and containerized applications, configured load balancers, VPC networks with subnets & firewall rules, implemented access control using Cloud IAM.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                                <span>2022</span>
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Microsoft Ignite Cloud Challenge<small>Microsoft Learn</small></h3>
-                                <p>Learnt the basic Azure concepts in IT operations, including networking, virtualization, identity, security, business continuity, disaster recovery, data platforms, and governance.</p>
-                            </div>
-                        </div> -->
-
-                    </div>
-                </div>
-
-                <div class="col-lg-6 col-12">
-                  <h2 class="mb-4 mobile-mt-2">Education</h2>
-
-                    <div class="timeline">
-                        <div class="timeline-wrapper">
-                             <div class="timeline-yr">
-                                  <span>2024</span>
-                             </div>
-                             <div class="timeline-info">
-                                  <h3><span>Bangalore Institute of Technology</span><small>Bangalore, Karnataka, India</small></h3>
-                                  <p>Completed Bachelor of Engineering (B.E.) in Computer Science and Engineering branch, with a GPA of 8.41.</p>
-                             </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                                <span>2019</span>
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Boys' High School and College</span><small>Prayagraj, Uttar Pradesh, India</small></h3>
-                                <p>Completed Senior Secondary (Class 12<sup>th</sup>) with an overall percentage of 88.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                                <span>2017</span>
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Boys' High School and College</span><small>Prayagraj, Uttar Pradesh, India</small></h3>
-                                <p>Completed High School (Class 10<sup>th</sup>) with an overall percentage of 93.</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact py-4" id="contact">
-      <div class="container">
-        <div class="row">
-          
-          <div class="col-lg-5 mr-lg-5 col-12">
-            <div class="contact-info w-100">
-              <h3 class="mb-3" style="text-align: center; color: white; padding-top: 5pt;">My Skills</h3>
-              <div class="skills-container">
-                <div class="skill-category">
-                <h4>Languages</h4>
-                <ul>
-                  <li><i class="fas fa-code"></i> Java</li>
-                  <li><i class="fas fa-mobile-alt"></i> Kotlin</li>
-                  <li><i class="fab fa-js-square"></i> JavaScript</li>
-                  <li><i class="fab fa-html5"></i> HTML</li>
-                  <li><i class="fab fa-css3-alt"></i> CSS</li>
-                  <li><i class="fas fa-database"></i> SQL</li>
-                </ul>
-              </div>
-            <div class="skill-category">
-                <h4>Frameworks</h4>
-                <ul>
-                  <li><i class="fab fa-react"></i> React.js</li>
-                  <li><i class="fab fa-android"></i> Jetpack Compose</li>
-                  <li><i class="fab fa-angular"></i> Angular</li>
-                  <li><i class="fab fa-node-js"></i> Node.js</li>
-                  <li><i class="fas fa-palette"></i> Material-UI</li>
-                  <li><i class="fab fa-bootstrap"></i> Bootstrap</li>
-                </ul>
-              </div>
-              <div class="skill-category">
-                <h4>Platforms</h4>
-                <ul>
-                  <li><i class="fas fa-database"></i> MySQL</li>
-                  <li><i class="fab fa-google"></i> Google Cloud</li>
-                  <li><i class="fas fa-fire"></i> Firebase</li>
-                  <li><i class="fab fa-github"></i> GitHub</li>
-                </ul>
-              </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6 col-12">
-            <div class="contact-form">
-              <h2 class="mb-4">Interested to work together? Let's talk</h2>
-
-              <form action="mailto:chandraniroy.sk@gmail.com" method="post" enctype="text/plain">
-                <div class="row">
-                  <div class="col-lg-6 col-12">
-                    <input type="text" class="form-control" name="name" placeholder="Your Name" id="name">
-                  </div>
-
-                  <div class="col-lg-6 col-12">
-                    <input type="email" class="form-control" name="email" placeholder="Email" id="email">
-                  </div>
-
-                  <div class="col-12" style="margin-top: 7pt;">
-                    <textarea name="message" rows="6" class="form-control" id="message" placeholder="Message"></textarea>
-                  </div>
-
-                  <div class="ml-lg-auto col-lg-5 col-12" style="margin-top: 7pt;">
-                    <input type="submit" class="form-control submit-btn" value="Send">
-                  </div>
-                </div>
-              </form>
-            </div>
-
-            <div class="contact-info d-flex justify-content-between align-items-center py-4 px-lg-5" style="margin-top: 20pt;">
-              <div class="contact-info-item">
-                <h3 class="mb-3 text-white">Say hello</h3>
-                <p class="footer-text mb-0">+91 79050 10961</p>
-                <p><a href="mailto:chandraniroy.sk@gmail.com">chandraniroy.sk@gmail.com</a></p>
-              </div>
-
-              <ul class="social-links">
-                   <li><a href="https://www.linkedin.com/in/abhirup-roy-595501241/" class="fab fa-linkedin" data-toggle="tooltip" data-placement="left" title="LinkedIn"></a></li>
-                   <li><a href="https://api.whatsapp.com/send?phone=917905010961" class="fab fa-whatsapp" data-toggle="tooltip" data-placement="left" title="WhatsApp"></a></li>
-                   <li><a href="https://discord.com/channels/@me/abhirup9427" class="fab fa-discord" data-toggle="tooltip" data-placement="left" title="Discord"></a></li>
+            <div class="role-body">
+              <h3>Paytm</h3>
+              <p class="role-title">Software Engineer</p>
+              <ul>
+                <li>Multi-agent pipeline porting merged Android PRs to iOS, self-correcting on build/tests (<strong>20+</strong> features).</li>
+                <li>AI code-review agent checking conventions and defect patterns (<strong>100+</strong> PRs reviewed, <strong>50+</strong> issues caught).</li>
+                <li>Replaced webview payment channel for SIM, plan, and device purchases with native client-side Braintree SDK on Android and iOS (saved cards &amp; autopay).</li>
+                <li>Payment recovery for SIM port-in orders, retrying status checks so no payment is double-charged or lost.</li>
+                <li>OTP-based account linking across <strong>3</strong> account types under concurrent updates.</li>
+              </ul>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>MVI</li>
+                <li>Coroutines/Flow</li>
+                <li>Braintree SDK (Android &amp; iOS)</li>
+                <li>Multi-Agent AI</li>
               </ul>
             </div>
+          </li>
+
+          <li class="role">
+            <div class="role-meta">
+              <p class="role-dates">May 2024 – Dec 2025</p>
+              <p class="role-place">Bengaluru</p>
+            </div>
+            <div class="role-body">
+              <h3>SmartQ – Compass Group</h3>
+              <p class="role-title">Software Engineer</p>
+              <ul>
+                <li>Vendor-agnostic Verifone &amp; Givex adapter for JWT gift-card and split payments, Docker-tested.</li>
+                <li>Trove meal-plan APIs for U.S. universities, recalculating checkout totals and credits dynamically.</li>
+              </ul>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Android SDK</li>
+                <li>Hilt</li>
+                <li>JWT</li>
+                <li>Docker</li>
+                <li>Verifone/Givex SDKs</li>
+                <li>Trove APIs</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role">
+            <div class="role-meta">
+              <p class="role-dates">Jun – Sep 2023</p>
+            </div>
+            <div class="role-body">
+              <h3>Code for GovTech</h3>
+              <ul>
+                <li>Selected from <strong>1,500+</strong> submissions (Top 5%) to build DIKSHA's digital learner passbook.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section wrap" id="stack">
+        <div class="section-head">
+          <p class="eyebrow">Tools</p>
+          <h2>Technical stack</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Kotlin</li>
+              <li>TypeScript</li>
+              <li>Java</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Backend &amp; Data</h3>
+            <ul class="tags">
+              <li>FastAPI</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+              <li>REST APIs</li>
+              <li>JWT/OAuth 2.0</li>
+              <li>Docker</li>
+              <li>AWS</li>
+              <li>GCP</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Mobile</h3>
+            <ul class="tags">
+              <li>Kotlin</li>
+              <li>Android SDK</li>
+              <li>Jetpack Compose</li>
+              <li>MVI</li>
+              <li>Coroutines/Flow</li>
+              <li>Hilt</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>AI &amp; Tooling</h3>
+            <ul class="tags">
+              <li>Gemini</li>
+              <li>AWS Bedrock</li>
+              <li>Multi-Agent Workflows</li>
+              <li>MCP</li>
+              <li>Agent Evaluation</li>
+            </ul>
           </div>
         </div>
+      </section>
+
+      <section class="section wrap split" id="about">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Recognition</p>
+            <h2>Achievements</h2>
+          </div>
+          <ul class="plain-list">
+            <li>LeetCode Knight (Top 2%, rating 2000+)</li>
+            <li>Finalist at GrabHack 2025, Elastic Forge the Future 2025, GSMA Nokia Open Gateway 2025</li>
+            <li>Code for GovTech Top 5% (1,500+ submissions)</li>
+          </ul>
         </div>
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Background</p>
+            <h2>Education</h2>
+          </div>
+          <ol class="edu-list">
+            <li>
+              <p class="edu-year">2024</p>
+              <h3>Bangalore Institute of Technology</h3>
+              <p class="edu-place">Bangalore, Karnataka, India</p>
+              <p>Completed Bachelor of Engineering (B.E.) in Computer Science and Engineering branch, with a GPA of 8.41.</p>
+            </li>
+            <li>
+              <p class="edu-year">2019</p>
+              <h3>Boys' High School and College</h3>
+              <p class="edu-place">Prayagraj, Uttar Pradesh, India</p>
+              <p>Completed Senior Secondary (Class 12<sup>th</sup>) with an overall percentage of 88.</p>
+            </li>
+            <li>
+              <p class="edu-year">2017</p>
+              <h3>Boys' High School and College</h3>
+              <p class="edu-place">Prayagraj, Uttar Pradesh, India</p>
+              <p>Completed High School (Class 10<sup>th</sup>) with an overall percentage of 93.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch</h2>
+          <p class="footer-copy">Email is the fastest way to reach me.</p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:chandraniroy.sk@gmail.com">chandraniroy.sk@gmail.com</a>
+            <button class="btn btn-copy" type="button" id="copy-email" data-email="chandraniroy.sk@gmail.com">Copy email</button>
+            <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Profiles">
+          <a href="https://github.com/abhirupr123">GitHub</a>
+          <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+          <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+          <a href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+        </nav>
       </div>
-    </section>
+      <div class="wrap footer-base">
+        <p>Abhirup Roy · Software Engineer</p>
+      </div>
+    </footer>
 
-    <!-- FOOTER -->
-     <footer class="footer py-5">
-          <div class="container">
-               <div class="row">
-
-                    <div class="col-lg-12 col-12">                                
-                        <p class="copyright-text text-center">Designed by Abhirup Roy</a></p>
-                        <p class="copyright-text text-center">Copyright &copy; 2026. All rights reserved</p>
-                        <div style="align-items: center; justify-content: center; display: flex;">
-                          <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">
-                        <img src="https://th.bing.com/th?id=ODLS.fc619bab-a786-4b75-8669-6881202d98da&w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2" style="padding: 5pt;"/>
-                          </a>
-                          <a href="https://github.com/abhirupr123">
-                        <img src="https://th.bing.com/th?id=ODLS.05409d17-5d83-4701-acc1-90430dd3b02c&w=32&h=32&qlt=92&pcl=fffffa&o=6&pid=1.2" style="padding: 5pt;"/>
-                        </a>
-                        <a href="https://drive.google.com/drive/folders/1hghwvBz-XDDJLczsPGDxa6zuwyBs6DLk">
-                        <i class="fab fa-google-drive fa-2x" style="padding: 5pt;"></i>
-                      </a>
-                        <a href="https://leetcode.com/u/abhirup_cr/">
-                        <img src="./images/project/leetcode.png" style="padding: 5pt; height: 45px; width: 45px;"></i>
-                        </a>
-                        <a href="https://www.cloudskillsboost.google/public_profiles/d5e812db-ae40-4d1f-b0e2-048b00a61e92">
-                        <img src="https://th.bing.com/th?id=ODLS.f49f0c0f-54fa-4963-a7e9-dcc52062e6f8&w=32&h=32&qlt=93&pcl=fffffa&o=6&pid=1.2" style="padding: 5pt;"/>                    
-                        </a>
-                      </div>
-                    </div>
-               </div>
-          </div>
-     </footer>
-
-    <script src="js/jquery-3.3.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/Headroom.js"></script>
-    <script src="js/jQuery.headroom.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/smoothscroll.js"></script>
-    <script src="js/custom.js"></script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
+    <script src="js/main.js" defer></script>
   </body>
 </html>
