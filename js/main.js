@@ -175,6 +175,10 @@ var CONTACT_ENDPOINT = "https://formsubmit.co/ajax/chandraniroy.sk@gmail.com";
     if (label) label.textContent = isSubmitting ? "Sending…" : "Send Message";
     if (icon) icon.hidden = isSubmitting;
     if (spinner) spinner.hidden = !isSubmitting;
+    if (form) form.setAttribute("aria-busy", isSubmitting ? "true" : "false");
+    [nameInput, emailInput, subjectInput, messageInput].forEach(function (input) {
+      if (input) input.disabled = isSubmitting;
+    });
   }
 
   function showSuccess() {

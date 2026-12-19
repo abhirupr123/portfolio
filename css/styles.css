@@ -545,7 +545,7 @@ h3 {
 }
 
 .contact-intro h2 {
-  max-width: 12ch;
+  max-width: 16ch;
 }
 
 .contact-lead {
@@ -677,6 +677,12 @@ h3 {
 .field input:hover,
 .field textarea:hover {
   border-color: var(--ink);
+}
+
+.field input:disabled,
+.field textarea:disabled {
+  opacity: 0.72;
+  cursor: wait;
 }
 
 .field input:focus,
