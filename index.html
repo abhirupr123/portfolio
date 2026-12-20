@@ -58,7 +58,7 @@
           <a class="btn" href="https://github.com/abhirupr123">GitHub</a>
           <a class="btn" href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
           <a class="btn" href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
-          <a class="btn" href="mailto:chandraniroy.sk@gmail.com">Email</a>
+          <a class="btn js-contact-link" href="#contact">Contact</a>
         </div>
 
         <ul class="proof-strip">
@@ -309,25 +309,103 @@
           </ol>
         </div>
       </section>
+
+      <section class="section wrap contact-section" id="contact">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow">Contact</p>
+            <h2>Interested in working together?</h2>
+            <p class="contact-lead">Reach out about engineering roles, payment and backend systems, or collaborations. Share a short note and I will follow up from there.</p>
+            <ul class="contact-cues">
+              <li>
+                <span class="contact-cue-label">Focus</span>
+                <span>Production payments, Python/FastAPI backends, and AI tooling</span>
+              </li>
+              <li>
+                <span class="contact-cue-label">Reply</span>
+                <span>Typically within 1–2 business days</span>
+              </li>
+              <li>
+                <span class="contact-cue-label">Based in</span>
+                <span>Noida, India · open to remote conversations</span>
+              </li>
+            </ul>
+            <nav class="contact-socials" aria-label="Profiles">
+              <a href="https://github.com/abhirupr123">GitHub</a>
+              <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+              <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+            </nav>
+          </div>
+
+          <div class="contact-card">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="contact-honey">Company website</label>
+                <input id="contact-honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name">Your Name</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Ada Lovelace">
+                  <p class="field-error" id="contact-name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="contact-email">Your Email</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder="you@company.com" inputmode="email">
+                  <p class="field-error" id="contact-email-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-subject">Subject <span class="optional">Optional</span></label>
+                <input id="contact-subject" name="subject" type="text" maxlength="120" placeholder="Role / Collaboration / Hello">
+                <p class="field-error" id="contact-subject-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <div class="field-label-row">
+                  <label for="contact-message">Message</label>
+                  <span class="char-count" id="contact-message-count">0 / 2000</span>
+                </div>
+                <textarea id="contact-message" name="message" rows="6" maxlength="2000" required placeholder="A few lines on the role, system, or idea you have in mind."></textarea>
+                <p class="field-error" id="contact-message-error" hidden></p>
+              </div>
+
+              <div class="form-status" id="contact-status" role="status" aria-live="polite" hidden></div>
+
+              <button class="btn btn-primary btn-send" type="submit" id="contact-submit">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 12h14M13 6l6 6-6 6"></path>
+                </svg>
+                <span class="btn-label">Send Message</span>
+                <span class="btn-spinner" hidden></span>
+              </button>
+            </form>
+
+            <div class="contact-success" id="contact-success" hidden>
+              <p class="success-kicker">Sent</p>
+              <h3>Message received</h3>
+              <p>Thanks for writing. I will read it and reply as soon as I can.</p>
+              <button class="btn" type="button" id="contact-reset">Send another message</button>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer" id="contact">
+    <footer class="site-footer">
       <div class="wrap footer-inner">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Get in touch</h2>
-          <p class="footer-copy">Email is the fastest way to reach me.</p>
-          <div class="email-row">
-            <a class="email-link" href="mailto:chandraniroy.sk@gmail.com">chandraniroy.sk@gmail.com</a>
-            <button class="btn btn-copy" type="button" id="copy-email" data-email="chandraniroy.sk@gmail.com">Copy email</button>
-            <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
-          </div>
+          <p class="eyebrow">Abhirup Roy</p>
+          <p class="footer-copy">Software Engineer · payments, backends, and AI tooling.</p>
         </div>
         <nav class="footer-links" aria-label="Profiles">
           <a href="https://github.com/abhirupr123">GitHub</a>
           <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
           <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
           <a href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a class="js-contact-link" href="#contact">Contact</a>
         </nav>
       </div>
       <div class="wrap footer-base">
