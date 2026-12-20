@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shipcert turns payment go-live checklists into executable integration contracts.">
+    <meta name="author" content="Abhirup Roy">
+    <meta name="theme-color" content="#f4f1ea">
+    <title>Shipcert | Abhirup Roy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c6b5c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='ui-sans-serif,system-ui,sans-serif' font-size='16' font-weight='700' fill='%23f4f1ea'%3EAR%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">AR</span>
+          <span class="brand-name">Abhirup Roy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../index.html#projects" aria-current="page">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#stack">Stack</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="detail-hero wrap">
+        <a class="detail-back" href="../index.html#projects">Back to projects</a>
+        <p class="eyebrow">Payments · Integration contracts</p>
+        <h1>Shipcert</h1>
+        <p class="detail-lead">Payment integrations often pass a happy-path UAT script and still fail in production. Shipcert turns a provider’s public API notes and go-live checklist into a small integration contract, runs a merchant against a gateway simulator that misbehaves on purpose, and writes a pass/fail report with the request transcript attached.</p>
+        <div class="cta-row"><a class="btn btn-primary" href="https://github.com/abhirupr123/shipcert" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <ul class="tags"><li>Node.js</li><li>TypeScript</li><li>MCP</li><li>GitHub Actions</li></ul>
+        <figure class="gallery-hero terminal-frame">
+          <img src="../images/projects/shipcert/demo.gif" alt="Shipcert demo recording: npm run demo:red then npm run demo:green" width="937" height="898">
+          <figcaption>Current demo recording of <code>npm run demo:red</code>, then <code>npm run demo:green</code>. The red run fails three Razorpay rules; the green run passes all six.</figcaption>
+        </figure>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>What it does</h2>
+        <p>Two contracts ship today, both taken from public docs: Razorpay Orders (6 rules) and Stripe PaymentIntents (5 rules). The simulator does not call the live Razorpay or Stripe APIs. It follows the contract: HTTP Basic auth, an idempotency key, webhook HMAC, and the routes and status words the contract names.</p>
+        <ul>
+          <li>A timeout on create-order should retry with the same receipt, not a second charge.</li>
+          <li>A browser redirect is not capture. The merchant has to read payment status.</li>
+          <li>A webhook with a bad signature must not fulfill.</li>
+          <li>A duplicated or late event must not fulfill twice or move a paid order back to pending.</li>
+        </ul>
+        <p>The checkout directory is still <code>grab_flow</code>. Shipcert is the project name. It replaces GrabFlow, a GrabHack 2025 project.</p>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>How it works</h2>
+        <ol class="how-steps"><li><strong>Load the contract</strong>YAML describes the provider, credentials fixtures, routes, signatures, and rules.</li><li><strong>Boot the simulator</strong>Gateway and fault injector run on two ports. The merchant is told only the gateway URL.</li><li><strong>Probe the merchant</strong>The runner calls checkout, callback, webhook, and attempt-status routes on the merchant.</li><li><strong>Inject faults</strong>The simulator can drop a create response, hold capture, send a bad signature, or replay a webhook.</li><li><strong>Write the report</strong>JSON, Markdown, and HTML reports include the transcript and the documentation URL for each rule.</li></ol>
+        <p>A stdio MCP server exposes <code>list_rules</code>, <code>verify</code>, and <code>compile_checklist</code>. A composite GitHub Action can run verify in CI. The current portfolio notes 27 tests. CI does not call Razorpay, Stripe, or a model provider.</p>
+        <div class="gallery-grid">
+          <figure class="shot-frame">
+            <img src="../images/projects/shipcert/demo-red.webp" alt="Shipcert red demo report with three failed Razorpay rules" width="937" height="898" loading="lazy">
+            <figcaption>Red demo: 3 passed, 3 failed.</figcaption>
+          </figure>
+          <figure class="shot-frame">
+            <img src="../images/projects/shipcert/demo-green.webp" alt="Shipcert green demo report with all six Razorpay rules passing" width="937" height="898" loading="lazy">
+            <figcaption>Green demo: 6 passed, 0 failed.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>Stack</h2>
+        <p>Node.js, TypeScript, YAML contracts, a local HTTP simulator, Node’s test runner, MCP, and GitHub Actions.</p>
+      </section>
+
+
+      <nav class="detail-nav wrap" aria-label="Project pages">
+        <a href="indic-support-triage.html">← Indic Support Triage</a>
+        <a href="specguard.html">SpecGuard →</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="eyebrow">Abhirup Roy</p>
+          <p class="footer-copy">Software Engineer · payments, backends, and AI tooling.</p>
+        </div>
+        <nav class="footer-links" aria-label="Profiles">
+          <a href="https://github.com/abhirupr123">GitHub</a>
+          <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+          <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+          <a href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="wrap footer-base">
+        <p>Abhirup Roy · Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

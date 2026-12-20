@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SignalBind issues a telco-verified consent receipt using GSMA Open Gateway APIs.">
+    <meta name="author" content="Abhirup Roy">
+    <meta name="theme-color" content="#f4f1ea">
+    <title>SignalBind | Abhirup Roy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c6b5c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='ui-sans-serif,system-ui,sans-serif' font-size='16' font-weight='700' fill='%23f4f1ea'%3EAR%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">AR</span>
+          <span class="brand-name">Abhirup Roy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../index.html#projects" aria-current="page">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#stack">Stack</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="detail-hero wrap">
+        <a class="detail-back" href="../index.html#projects">Back to projects</a>
+        <p class="eyebrow">Hackathon · GSMA Nokia Open Gateway 2025</p>
+        <h1>SignalBind</h1>
+        <p class="detail-lead">A telco-verified consent receipt for digital onboarding. SignalBind uses GSMA Open Gateway APIs via Nokia Network-as-Code so consent is tied to the current SIM holder, not only to whoever can receive an OTP.</p>
+        <div class="cta-row"><a class="btn btn-primary" href="https://github.com/abhirupr123/signalbind" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Node.js</li><li>TypeScript</li><li>Express</li><li>OAuth2</li><li>JWT</li></ul>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>What it does</h2>
+        <p>UPI apps, wallets, and microloan services often treat a received OTP as proof that the user owns the number. In prepaid-heavy markets, numbers are recycled. SignalBind adds a network check: the operator confirms that the number is valid, has not been reassigned recently, and belongs to the current SIM holder. That confirmation is bound into a receipt that can be audited later.</p>
+        <ul>
+          <li>Number Verification API confirms the SIM holder owns the number.</li>
+          <li>Number Recycling API checks whether the number was reassigned recently.</li>
+          <li>SIM Swap Detection is optional and can flag a recent SIM change.</li>
+          <li>The backend generates a signed consent receipt as a JWT and stores an evidence bundle with API response IDs and timestamps.</li>
+        </ul>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>How it works</h2>
+        <ol class="how-steps"><li><strong>Capture the number</strong>The Android app reads the mobile number from the device and shows the consent scope.</li><li><strong>Collect consent</strong>The user agrees to number-ownership verification and a recycling check. SIM-swap detection is optional.</li><li><strong>Call the network</strong>The Node.js service talks to Nokia Network-as-Code after an OAuth2 token exchange.</li><li><strong>Issue the receipt</strong>A signed JWT records the decision, evidence IDs, and issue time.</li><li><strong>Verify later</strong>Anyone with the receipt ID can check integrity and the evidence trail.</li></ol>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>Android screens</h2>
+        <p>These screenshots are shown at their native size, about 355×692, inside phone frames.</p>
+        <div class="phone-gallery">
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/01.png" alt="SignalBind start screen: bind consent to the rightful SIM holder" width="354" height="691">
+            <figcaption>Start verification</figcaption>
+          </figure>
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/02.png" alt="SignalBind screen showing the auto-detected phone number" width="358" height="696" loading="lazy">
+            <figcaption>Number from the SIM</figcaption>
+          </figure>
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/03.png" alt="SignalBind consent screen for ownership and recycling checks" width="353" height="692" loading="lazy">
+            <figcaption>Consent and scope</figcaption>
+          </figure>
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/04.png" alt="SignalBind network check results for verification and recycling" width="358" height="691" loading="lazy">
+            <figcaption>Network checks</figcaption>
+          </figure>
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/05.png" alt="SignalBind signed consent receipt with JWT" width="354" height="690" loading="lazy">
+            <figcaption>Signed receipt</figcaption>
+          </figure>
+          <figure class="phone-frame">
+            <img src="../images/projects/signalbind/06.png" alt="SignalBind audit and verification status for a receipt" width="358" height="694" loading="lazy">
+            <figcaption>Audit status</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>Stack</h2>
+        <p>Android with Jetpack Compose and Kotlin; Node.js, TypeScript, and Express; Nokia Network-as-Code; OAuth2 and JWT. MongoDB or PostgreSQL are listed as optional stores for audit logs.</p>
+      </section>
+
+
+      <nav class="detail-nav wrap" aria-label="Project pages">
+        <a href="digital-learners-passbook.html">← Digital Learners' Passbook</a>
+        <a href="crack-detective.html">Crack Detective →</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="eyebrow">Abhirup Roy</p>
+          <p class="footer-copy">Software Engineer · payments, backends, and AI tooling.</p>
+        </div>
+        <nav class="footer-links" aria-label="Profiles">
+          <a href="https://github.com/abhirupr123">GitHub</a>
+          <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+          <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+          <a href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="wrap footer-base">
+        <p>Abhirup Roy · Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
