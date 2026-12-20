@@ -202,6 +202,40 @@ a:hover {
   padding: 72px 0 48px;
 }
 
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 48px;
+  align-items: center;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.hero-portrait {
+  margin: 0;
+  width: 264px;
+  height: 264px;
+  justify-self: end;
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: #efe6d6;
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--line);
+}
+
+[data-theme="dark"] .hero-portrait img {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line-strong));
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px color-mix(in srgb, var(--accent) 45%, var(--line-strong));
+}
+
 .eyebrow {
   margin: 0 0 10px;
   color: var(--accent-ink);
@@ -881,6 +915,19 @@ h3 {
 
   .hero {
     padding: 40px 0 32px;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+    justify-items: start;
+  }
+
+  .hero-portrait {
+    width: 188px;
+    height: 188px;
+    justify-self: start;
+    order: -1;
   }
 
   .project-grid,
