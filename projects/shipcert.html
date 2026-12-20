@@ -55,9 +55,9 @@
         <p class="detail-lead">Payment integrations often pass a happy-path UAT script and still fail in production. Shipcert turns a provider’s public API notes and go-live checklist into a small integration contract, runs a merchant against a gateway simulator that misbehaves on purpose, and writes a pass/fail report with the request transcript attached.</p>
         <div class="cta-row"><a class="btn btn-primary" href="https://github.com/abhirupr123/shipcert" target="_blank" rel="noopener noreferrer">GitHub</a></div>
         <ul class="tags"><li>Node.js</li><li>TypeScript</li><li>MCP</li><li>GitHub Actions</li></ul>
-        <figure class="gallery-hero terminal-frame">
-          <img src="../images/projects/shipcert/demo.gif" alt="Shipcert demo recording: npm run demo:red then npm run demo:green" width="937" height="898">
-          <figcaption>Current demo recording of <code>npm run demo:red</code>, then <code>npm run demo:green</code>. The red run fails three Razorpay rules; the green run passes all six.</figcaption>
+        <figure class="gallery-hero shot-frame">
+          <img src="../images/projects/shipcert/hero.webp" alt="Shipcert contract board showing Razorpay and Stripe go-live rules" width="1600" height="920">
+          <figcaption>Designed contract board for the Razorpay and Stripe rules. The demo merchant results shown here are the red and green runs from the repository demo.</figcaption>
         </figure>
       </section>
 
@@ -77,16 +77,10 @@
         <h2>How it works</h2>
         <ol class="how-steps"><li><strong>Load the contract</strong>YAML describes the provider, credentials fixtures, routes, signatures, and rules.</li><li><strong>Boot the simulator</strong>Gateway and fault injector run on two ports. The merchant is told only the gateway URL.</li><li><strong>Probe the merchant</strong>The runner calls checkout, callback, webhook, and attempt-status routes on the merchant.</li><li><strong>Inject faults</strong>The simulator can drop a create response, hold capture, send a bad signature, or replay a webhook.</li><li><strong>Write the report</strong>JSON, Markdown, and HTML reports include the transcript and the documentation URL for each rule.</li></ol>
         <p>A stdio MCP server exposes <code>list_rules</code>, <code>verify</code>, and <code>compile_checklist</code>. A composite GitHub Action can run verify in CI. The current portfolio notes 27 tests. CI does not call Razorpay, Stripe, or a model provider.</p>
-        <div class="gallery-grid">
-          <figure class="shot-frame">
-            <img src="../images/projects/shipcert/demo-red.webp" alt="Shipcert red demo report with three failed Razorpay rules" width="937" height="898" loading="lazy">
-            <figcaption>Red demo: 3 passed, 3 failed.</figcaption>
-          </figure>
-          <figure class="shot-frame">
-            <img src="../images/projects/shipcert/demo-green.webp" alt="Shipcert green demo report with all six Razorpay rules passing" width="937" height="898" loading="lazy">
-            <figcaption>Green demo: 6 passed, 0 failed.</figcaption>
-          </figure>
-        </div>
+        <figure class="gallery-hero terminal-frame">
+          <img src="../images/projects/shipcert/demo.gif" alt="Shipcert demo recording: npm run demo:red then npm run demo:green" width="937" height="898" loading="lazy">
+          <figcaption>Repository demo recording of <code>npm run demo:red</code>, then <code>npm run demo:green</code>.</figcaption>
+        </figure>
       </section>
 
       <section class="detail-section wrap">
