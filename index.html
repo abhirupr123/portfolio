@@ -71,76 +71,205 @@
       <section class="section wrap" id="projects">
         <div class="section-head">
           <p class="eyebrow">Selected work</p>
-          <h2>Flagship projects</h2>
-          <p>Applications and tools built around citations, verification, agent evaluation, and payment-integration failure modes.</p>
+          <h2>Projects</h2>
+          <p>Each project has a visual, a write-up of what it does and how it works, and links to the code. Open a card for the full page.</p>
         </div>
 
-        <div class="project-grid">
-          <article class="card">
-            <p class="card-kicker">Fintech · Cited analysis</p>
-            <h3>IPOLens — Cited IPO Analysis</h3>
-            <p>Built so analysts can trace every IPO figure to its prospectus page. Handles 500+ page RHPs with a <code>SKIP LOCKED</code> queue, transactional outbox, SHA-256 store, cited <code>Decimal</code> financials, and audit log.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>PostgreSQL</li>
-              <li>Docker</li>
-            </ul>
-            <p class="metric">139 tests</p>
-            <div class="card-links">
-              <a href="https://github.com/abhirupr123/ipolens">GitHub</a>
-            </div>
-          </article>
+        <div class="project-group">
+          <div class="project-group-head">
+            <h3>Featured projects</h3>
+            <p>Cited analysis, verification, agent evaluation, payment contracts, and specification review.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <a class="project-visual" href="projects/ipolens.html">
+                <img src="images/projects/ipolens/hero.webp" alt="IPOLens paper working file with cited Northwind Sensors figures, page numbers, and quotes" width="1600" height="920" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">Fintech · Cited analysis</p>
+                <h3><a href="projects/ipolens.html">IPOLens — Cited IPO Analysis</a></h3>
+                <p>Built so analysts can trace every IPO figure to its prospectus page. Handles 500+ page RHPs with a <code>SKIP LOCKED</code> queue, transactional outbox, SHA-256 store, cited <code>Decimal</code> financials, and audit log.</p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>PostgreSQL</li>
+                  <li>Docker</li>
+                </ul>
+                <p class="metric">139 tests</p>
+                <div class="card-links">
+                  <a href="projects/ipolens.html">View project</a>
+                  <a href="https://github.com/abhirupr123/ipolens">GitHub</a>
+                </div>
+              </div>
+            </article>
 
-          <article class="card">
-            <p class="card-kicker">AI · Verification</p>
-            <h3>FactScope — AI Verification Platform</h3>
-            <p>Chrome extension + FastAPI backend using Gemini to extract checkable claims from pages and images, with SQLite FTS5 ranking evidence for cited findings.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>SQLite</li>
-              <li>Gemini</li>
-            </ul>
-            <p class="metric">109 tests</p>
-            <div class="card-links">
-              <a href="https://github.com/abhirupr123/factscope">GitHub</a>
-              <a href="https://factscope.netlify.app/">Live Demo</a>
-            </div>
-          </article>
+            <article class="project-card">
+              <a class="project-visual" href="projects/factscope.html">
+                <img src="images/projects/factscope/live.webp" alt="FactScope live site: Get the context behind a claim, not a truth button" width="1440" height="1000" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">AI · Verification</p>
+                <h3><a href="projects/factscope.html">FactScope — AI Verification Platform</a></h3>
+                <p>Chrome extension + FastAPI backend using Gemini to extract checkable claims from pages and images, with SQLite FTS5 ranking evidence for cited findings.</p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>SQLite</li>
+                  <li>Gemini</li>
+                </ul>
+                <p class="metric">109 tests</p>
+                <div class="card-links">
+                  <a href="projects/factscope.html">View project</a>
+                  <a href="https://github.com/abhirupr123/factscope">GitHub</a>
+                  <a href="https://factscope.netlify.app/">Live Demo</a>
+                </div>
+              </div>
+            </article>
 
-          <article class="card">
-            <p class="card-kicker">AI · Agent evaluation</p>
-            <h3>Indic Support Triage — LLM Agent Benchmark</h3>
-            <p>OpenEnv environment served by FastAPI to train and evaluate LLM support agents on email triage and replies. v2 adds rubric grading, unsafe-reply penalties, a 60-email Hinglish/Hindi/English fintech task, and 12 held-out emails.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>OpenEnv</li>
-              <li>Pytest</li>
-              <li>GitHub Actions</li>
-            </ul>
-            <p class="metric">33 tests</p>
-            <div class="card-links">
-              <a href="https://github.com/abhirupr123/email-triage-env">GitHub</a>
-            </div>
-          </article>
+            <article class="project-card">
+              <a class="project-visual" href="projects/indic-support-triage.html">
+                <img src="images/projects/indic/hero.webp" alt="Indic Support Triage inbox with a sample Hinglish email, category, priority, and queue" width="1600" height="920" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">AI · Agent evaluation</p>
+                <h3><a href="projects/indic-support-triage.html">Indic Support Triage — LLM Agent Benchmark</a></h3>
+                <p>OpenEnv environment served by FastAPI to train and evaluate LLM support agents on email triage and replies. v2 adds rubric grading, unsafe-reply penalties, a 60-email Hinglish/Hindi/English fintech task, and 12 held-out emails.</p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>OpenEnv</li>
+                  <li>Pytest</li>
+                  <li>GitHub Actions</li>
+                </ul>
+                <p class="metric">33 tests</p>
+                <div class="card-links">
+                  <a href="projects/indic-support-triage.html">View project</a>
+                  <a href="https://github.com/abhirupr123/email-triage-env">GitHub</a>
+                </div>
+              </div>
+            </article>
 
-          <article class="card">
-            <p class="card-kicker">Payments · Integration contracts</p>
-            <h3>Shipcert — Payment Integration Verifier</h3>
-            <p>Turns Razorpay (6 rules) and Stripe (5 rules) go-live checklists into executable contracts run against an Express fault-injecting simulator for duplicate webhooks and bad signatures.</p>
-            <ul class="tags">
-              <li>Node.js</li>
-              <li>TypeScript</li>
-              <li>MCP</li>
-              <li>GitHub Actions</li>
-            </ul>
-            <p class="metric">27 tests</p>
-            <div class="card-links">
-              <a href="https://github.com/abhirupr123/shipcert">GitHub</a>
-            </div>
-          </article>
+            <article class="project-card">
+              <a class="project-visual" href="projects/shipcert.html">
+                <img src="images/projects/shipcert/hero.webp" alt="Shipcert contract board showing Razorpay and Stripe go-live rules" width="1600" height="920" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">Payments · Integration contracts</p>
+                <h3><a href="projects/shipcert.html">Shipcert — Payment Integration Verifier</a></h3>
+                <p>Turns Razorpay (6 rules) and Stripe (5 rules) go-live checklists into executable contracts run against an Express fault-injecting simulator for duplicate webhooks and bad signatures.</p>
+                <ul class="tags">
+                  <li>Node.js</li>
+                  <li>TypeScript</li>
+                  <li>MCP</li>
+                  <li>GitHub Actions</li>
+                </ul>
+                <p class="metric">27 tests</p>
+                <div class="card-links">
+                  <a href="projects/shipcert.html">View project</a>
+                  <a href="https://github.com/abhirupr123/shipcert">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-visual" href="projects/specguard.html">
+                <img src="images/projects/specguard/overview.webp" alt="SpecGuard Orion DC-01 commissioning readiness dashboard with cited compliance findings" width="1440" height="900" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">EPC · Specification review</p>
+                <h3><a href="projects/specguard.html">SpecGuard — Data-centre compliance review</a></h3>
+                <p>Compares approved client specifications with vendor submittals, keeps page-level evidence for each finding, and shows commissioning readiness for the Orion DC-01 reference project.</p>
+                <ul class="tags">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Gemini</li>
+                  <li>Supabase</li>
+                </ul>
+                <div class="card-links">
+                  <a href="projects/specguard.html">View project</a>
+                  <a href="https://github.com/abhirupr123/specguard">GitHub</a>
+                  <a href="https://specguard-alpha.vercel.app">Live Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-group">
+          <div class="project-group-head">
+            <h3>Hackathon and program projects</h3>
+            <p>Work from Code for GovTech, GSMA Nokia Open Gateway 2025, and HackFest 2023.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <a class="project-visual" href="projects/digital-learners-passbook.html">
+                <img src="images/projects/dlp/home.webp" alt="Digital Learners' Passbook home screen with DIKSHA and Digital India branding" width="1600" height="812" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">GovTech · DIKSHA</p>
+                <h3><a href="projects/digital-learners-passbook.html">Digital Learners' Passbook</a></h3>
+                <p>A digital docket of a learner's verified credentials. DigiLocker APIs gather marksheets, degrees, and course certificates, then the passbook presents them as a shareable summary.</p>
+                <ul class="tags">
+                  <li>Angular</li>
+                  <li>Node.js</li>
+                  <li>DigiLocker</li>
+                  <li>Bootstrap</li>
+                </ul>
+                <div class="card-links">
+                  <a href="projects/digital-learners-passbook.html">View project</a>
+                  <a href="https://github.com/abhirupr123/digital-learners-passbook">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-visual phones" href="projects/signalbind.html">
+                <span class="phone-frame">
+                  <img src="images/projects/signalbind/01.png" alt="SignalBind Android screen: bind consent to the rightful SIM holder" width="354" height="691" loading="lazy">
+                </span>
+                <span class="phone-frame">
+                  <img src="images/projects/signalbind/05.png" alt="SignalBind signed consent receipt screen" width="354" height="690" loading="lazy">
+                </span>
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">Hackathon · Telco security</p>
+                <h3><a href="projects/signalbind.html">SignalBind</a></h3>
+                <p>Telco-verified consent receipts for GSMA Nokia Open Gateway Hackathon 2025. Network checks bind onboarding consent to the current SIM holder, then issue a signed receipt for audit.</p>
+                <ul class="tags">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                  <li>Node.js</li>
+                  <li>TypeScript</li>
+                </ul>
+                <div class="card-links">
+                  <a href="projects/signalbind.html">View project</a>
+                  <a href="https://github.com/abhirupr123/signalbind">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-visual" href="projects/crack-detective.html">
+                <img src="images/projects/crack-detective/landing.webp" alt="Crack Detective landing page for vehicle damage detection" width="1600" height="777" loading="lazy">
+              </a>
+              <div class="project-card-body">
+                <p class="card-kicker">HackFest 2023 · Computer vision</p>
+                <h3><a href="projects/crack-detective.html">Crack Detective</a></h3>
+                <p>A computer-vision web app that flags cracks and dents and measures object dimensions from uploaded images, camera capture, or a live feed.</p>
+                <ul class="tags">
+                  <li>React</li>
+                  <li>Python</li>
+                  <li>Flask</li>
+                  <li>OpenCV</li>
+                </ul>
+                <div class="card-links">
+                  <a href="projects/crack-detective.html">View project</a>
+                  <a href="https://github.com/abhirupr123/crack_detective">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
         </div>
       </section>
 
@@ -208,7 +337,7 @@
             <div class="role-body">
               <h3>Code for GovTech</h3>
               <ul>
-                <li>Selected from <strong>1,500+</strong> submissions (Top 5%) to build DIKSHA's digital learner passbook.</li>
+                <li>Selected from <strong>1,500+</strong> submissions (Top 5%) to build DIKSHA's <a href="projects/digital-learners-passbook.html">digital learner passbook</a>.</li>
               </ul>
             </div>
           </li>
@@ -278,7 +407,7 @@
           </div>
           <ul class="plain-list">
             <li>LeetCode Knight (Top 2%, rating 2000+)</li>
-            <li>Finalist at GrabHack 2025, Elastic Forge the Future 2025, GSMA Nokia Open Gateway 2025</li>
+            <li>Finalist at GrabHack 2025, Elastic Forge the Future 2025, <a href="projects/signalbind.html">GSMA Nokia Open Gateway 2025</a></li>
             <li>Code for GovTech Top 5% (1,500+ submissions)</li>
           </ul>
         </div>

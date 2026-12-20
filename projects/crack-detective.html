@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Crack Detective detects vehicle cracks and dents and measures object dimensions.">
+    <meta name="author" content="Abhirup Roy">
+    <meta name="theme-color" content="#f4f1ea">
+    <title>Crack Detective | Abhirup Roy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c6b5c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='ui-sans-serif,system-ui,sans-serif' font-size='16' font-weight='700' fill='%23f4f1ea'%3EAR%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">AR</span>
+          <span class="brand-name">Abhirup Roy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../index.html#projects" aria-current="page">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#stack">Stack</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="detail-hero wrap">
+        <a class="detail-back" href="../index.html#projects">Back to projects</a>
+        <p class="eyebrow">HackFest 2023 · Computer vision</p>
+        <h1>Crack Detective</h1>
+        <p class="detail-lead">A computer-vision web application that automates vehicle damage detection and component dimension measurement. It flags cracks and dents, and it measures geometric dimensions of objects from a still image or a live feed.</p>
+        <div class="cta-row"><a class="btn btn-primary" href="https://github.com/abhirupr123/crack_detective" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <ul class="tags"><li>React</li><li>Chakra UI</li><li>Python</li><li>Flask</li><li>OpenCV</li><li>Firebase</li></ul>
+        <figure class="gallery-hero shot-frame">
+          <img src="../images/projects/crack-detective/landing.webp" alt="Crack Detective landing page with a damaged vehicle photo and detection boxes" width="1600" height="777">
+          <figcaption>Landing page.</figcaption>
+        </figure>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>What it does</h2>
+        <ul>
+          <li>Crack and dent detection on vehicle bodies or manufacturing parts.</li>
+          <li>Dimension measurement for squares, triangles, polygons, and similar shapes.</li>
+          <li>Sign in and sign up with Firebase Auth.</li>
+          <li>Upload an image, capture from the camera, or start a live feed for measurement.</li>
+          <li>Show processed images with bounding boxes or measurement annotations.</li>
+        </ul>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>How it works</h2>
+        <ol class="how-steps"><li><strong>Sign in</strong>Firebase Auth gates the dashboard.</li><li><strong>Choose a mode</strong>The dashboard switches between crack and dent detection and dimension measurement.</li><li><strong>Provide an image</strong>Upload a file, open the camera, or start the live measurement feed.</li><li><strong>Run the backend</strong>Flask receives the image. OpenCV handles processing. Custom models classify surface damage.</li><li><strong>Read the result</strong>The UI shows the annotated image, including measured lengths when that mode is used.</li></ol>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>Screens</h2>
+        <div class="gallery-grid">
+          <figure class="shot-frame">
+            <img src="../images/projects/crack-detective/capabilities.webp" alt="Crack Detective core capabilities for damage detection and dimension measurement" width="1600" height="779" loading="lazy">
+            <figcaption>Core capabilities.</figcaption>
+          </figure>
+          <figure class="shot-frame">
+            <img src="../images/projects/crack-detective/measurement.webp" alt="Dimension measurement result showing millimetre readings on a phone" width="859" height="663" loading="lazy">
+            <figcaption>Measurement result.</figcaption>
+          </figure>
+          <figure class="shot-frame">
+            <img src="../images/projects/crack-detective/upload-detect.webp" alt="Crack and dent detection upload and camera screen" width="1600" height="780" loading="lazy">
+            <figcaption>Detection upload screen.</figcaption>
+          </figure>
+          <figure class="shot-frame">
+            <img src="../images/projects/crack-detective/upload-measure.webp" alt="Dimension measurement upload and live feed screen" width="1600" height="782" loading="lazy">
+            <figcaption>Measurement upload screen.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="detail-section wrap">
+        <h2>Stack</h2>
+        <p>React, Chakra UI, Framer Motion, Firebase, Axios, Python Flask, OpenCV, NumPy, and custom damage-detection models.</p>
+      </section>
+
+
+      <nav class="detail-nav wrap" aria-label="Project pages">
+        <a href="signalbind.html">← SignalBind</a>
+        <a href="../index.html#projects">All projects →</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="eyebrow">Abhirup Roy</p>
+          <p class="footer-copy">Software Engineer · payments, backends, and AI tooling.</p>
+        </div>
+        <nav class="footer-links" aria-label="Profiles">
+          <a href="https://github.com/abhirupr123">GitHub</a>
+          <a href="https://www.linkedin.com/in/abhirup-roy-595501241/">LinkedIn</a>
+          <a href="https://leetcode.com/u/abhirup_cr/">LeetCode</a>
+          <a href="https://drive.google.com/file/d/10nx8h01d9l4xoYPDRmi6_eFwefAZPYPE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="wrap footer-base">
+        <p>Abhirup Roy · Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
